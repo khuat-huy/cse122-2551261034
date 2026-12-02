@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: linear-gradient(180deg, #eef2f6, #e7ebef);
+  color: #000;
+  font-family: Tahoma, Verdana, "Segoe UI", sans-serif;
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+.khung-km {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+header {
+  padding: 14px;
+  background: #c8102e;
+  color: #ffffff;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.dai-phu {
+  padding: 7px;
+  background: #fbe3e8;
+  color: #c8102e;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.noidung {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  align-items: start;
+  min-height: 514px;
+}
+
+.cot-phai {
+  grid-column: 3;
+  grid-row: 1;
+  padding: 20px 20px 0 0;
+}
+
+.cot-trai {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: end;
+  padding: 0 0 16px;
+}
+
+.vach-doc {
+  grid-column: 2;
+  grid-row: 1;
+  width: 1px;
+  height: 290px;
+  margin-top: 22px;
+  background: #e7e8ea;
+}
+
+.anh-san-pham {
+  float: right;
+  width: 180px;
+  height: auto;
+  margin: 0 0 8px 6px;
+}
+
+h2 {
+  margin: 0 0 6px 35px;
+  color: #c8102e;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+ul {
+  margin: 0 0 24px;
+  padding-left: 40px;
+}
+
+@media (max-width: 900px) {
+  .noidung {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .vach-doc {
+    display: none;
+  }
+
+  .cot-phai,
+  .cot-trai {
+    grid-column: 1;
+    grid-row: auto;
+    padding: 0 20px 16px;
+  }
+
+  .cot-phai {
+    padding-top: 20px;
+  }
+
+  .cot-trai {
+    align-self: auto;
+  }
+
+  .anh-san-pham {
+    float: none;
+    display: block;
+    margin: 0 auto 12px;
+  }
+
+  h2 {
+    margin-left: 0;
+  }
+}
