@@ -1,0 +1,17 @@
+:root {
+  color-scheme: light;
+  --page: #f7f9fc;
+  --background-start: #edf1ff;
+  --card: #ffffff;
+  --text: #1e293b;
+  --muted: #536479;
+  --border: #e2e8f0;
+  --indigo: #4f46e5;
+  --indigo-hover: #4338ca;
+  --badge: #eef2ff;
+  --badge-ink: #4338ca;
+  --button: #eef2f7;
+  --button-hover: #e2e8f0;
+  --on-accent: #ffffff;
+  --shadow: 0 8px 24px rgb(30 41 59 / 8%);
+}
