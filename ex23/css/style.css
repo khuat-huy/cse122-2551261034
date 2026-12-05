@@ -1,0 +1,28 @@
+:root {
+  color-scheme: light;
+  --nen: #f4f7fb;
+  --chu: #0f172a;
+  --chu-phu: #475569;
+  --nen-anh: #dbe4ee;
+  --chu-anh: #ffffff;
+  --lop-phu: rgb(0 0 0 / 88%);
+  --bong: 0 8px 16px rgb(15 23 42 / 14%);
+  --thoi-gian: 260ms;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--nen);
+  color: var(--chu);
+  font: 16px/1.5 Arial, Helvetica, sans-serif;
+}
+
+.thu-vien {
+  max-width: 1060px;
+  margin-inline: auto;
+  padding: 24px 16px 32px;
+}
