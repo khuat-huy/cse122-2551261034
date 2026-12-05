@@ -1,0 +1,12 @@
+:root {
+  --red: #c62828;
+  --dark-red: #8e0000;
+  --yellow: #ffe082;
+  --surface: #ffffff;
+  --page: #ffffff;
+  --text: #171717;
+  --heading: var(--red);
+  --border: #e0e0e0;
+  --on-red: #ffffff;
+  --on-yellow: #231a06;
+}
