@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 28px 16px;
+  background: #fcfdfd;
+  color: #f1f4f6;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.effect-lab {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #0a0f13;
+}
+
+.khung-anh {
+  width: min(100%, 460px);
+  margin: 0 auto 24px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #1c2226;
+}
+
+.lab-image {
+  display: block;
+  width: min(100%, 320px);
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+  transition: filter 250ms ease, transform 250ms ease, opacity 250ms ease;
+}
+
+.khung-anh figcaption {
+  width: fit-content;
+  margin: 14px auto 0;
+  color: #e6bf51;
+  font-size: 28px;
+  font-style: italic;
+  text-align: center;
+  line-height: 1.2;
+}
+
+@supports (background-clip: text) {
+  .khung-anh figcaption {
+    background-image: linear-gradient(110deg, #dcae28, #fff0b3 50%, #ca8b12);
+    background-clip: text;
+    color: transparent;
+  }
+}
