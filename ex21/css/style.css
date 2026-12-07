@@ -10,3 +10,28 @@
   --on-red: #ffffff;
   --on-yellow: #231a06;
 }
+
+* {
+  box-sizing: border-box;
+}
+
+.portal {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr) 160px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  max-width: 1300px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background-color: var(--page);
+  color: var(--text);
+  font: 16px/1.45 Arial, Helvetica, sans-serif;
+}
+
+.main {
+  grid-area: main;
+  min-width: 0;
+  padding: 20px 22px;
+}
