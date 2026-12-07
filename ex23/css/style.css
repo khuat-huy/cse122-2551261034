@@ -26,3 +26,20 @@ body {
   margin-inline: auto;
   padding: 24px 16px 32px;
 }
+
+.tieu-de {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.tieu-de h1 {
+  margin: 0 0 2px;
+  font-size: clamp(1.375rem, 3.3vw, 1.75rem);
+  line-height: 1.25;
+}
+
+.tieu-de p {
+  margin: 0;
+  color: var(--chu-phu);
+  font-size: 0.875rem;
+}
