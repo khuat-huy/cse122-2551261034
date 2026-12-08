@@ -51,3 +51,39 @@ body {
     color: transparent;
   }
 }
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 740px;
+  margin: 0 auto;
+}
+
+.thanh-nut button {
+  padding: 8px 16px;
+  border: 1px solid #34414a;
+  border-radius: 8px;
+  background: #202b32;
+  color: inherit;
+  font: inherit;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.thanh-nut button:hover {
+  background: #30414d;
+}
+
+.thanh-nut button[aria-pressed="true"] {
+  border-color: #0d6efd;
+  background: #0d6efd;
+  color: #fff;
+}
+
+.thanh-nut button:focus-visible {
+  outline: 2px solid #ffe08a;
+  outline-offset: 3px;
+}
