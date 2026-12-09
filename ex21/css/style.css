@@ -35,3 +35,30 @@
   min-width: 0;
   padding: 20px 22px;
 }
+
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 74px;
+  padding: 12px 22px;
+  background: var(--red) linear-gradient(rgb(142 0 0 / 72%), rgb(142 0 0 / 72%));
+  background-image: linear-gradient(rgb(142 0 0 / 72%), rgb(142 0 0 / 72%)), url("../images/banner-background.jpg");
+  background-position: center;
+  background-size: cover;
+  color: var(--on-red);
+}
+
+.banner img {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+}
+
+.banner h1 {
+  margin: 0;
+  font-size: clamp(1.125rem, 2.4vw, 1.5rem);
+  line-height: 1.2;
+  text-shadow: 0 1px 3px #500000;
+}
