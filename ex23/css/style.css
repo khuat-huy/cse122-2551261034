@@ -43,3 +43,9 @@ body {
   color: var(--chu-phu);
   font-size: 0.875rem;
 }
+
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
