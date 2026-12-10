@@ -87,3 +87,23 @@ body {
   outline: 2px solid #ffe08a;
   outline-offset: 3px;
 }
+
+.lab-image[data-effect="gray"] {
+  filter: grayscale(1);
+}
+
+.lab-image[data-effect="xray"] {
+  filter: grayscale(1) invert(1) contrast(1.25);
+}
+
+.lab-image[data-effect="invert"] {
+  filter: invert(1);
+}
+
+.lab-image[data-effect="flip-h"] {
+  transform: scaleX(-1);
+}
+
+.lab-image[data-effect="flip-v"] {
+  transform: scaleY(-1);
+}
