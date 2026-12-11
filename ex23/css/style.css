@@ -49,3 +49,19 @@ body {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
+
+.o-anh {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  border-radius: 12px;
+  background: var(--nen-anh);
+  box-shadow: var(--bong);
+}
+
+.o-anh img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
