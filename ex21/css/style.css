@@ -62,3 +62,32 @@
   line-height: 1.2;
   text-shadow: 0 1px 3px #500000;
 }
+
+.menu {
+  grid-area: menu;
+  padding-top: 12px;
+  background: linear-gradient(var(--red), var(--dark-red));
+  color: var(--on-red);
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding: 11px 16px;
+  border-bottom: 1px solid rgb(255 255 255 / 22%);
+  color: inherit;
+  font-size: 0.9rem;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+  background: rgb(0 0 0 / 18%);
+  text-decoration: underline;
+}
