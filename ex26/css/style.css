@@ -1,3 +1,19 @@
 .club-card {
   max-width: 720px;
 }
+
+:root {
+  color-scheme: light;
+  --field-background: #ffffff;
+  --field-text: #19242e;
+  --field-border: #bdc8ce;
+  --field-muted: #52606b;
+  --card-surface: #ffffff;
+  --card-text: #19242e;
+  --focus-color: #005fae;
+}
+
+.club-card {
+  color: var(--card-text);
+  background-color: var(--card-surface);
+}
