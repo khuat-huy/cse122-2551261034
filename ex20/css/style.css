@@ -107,3 +107,23 @@ body {
 .lab-image[data-effect="flip-v"] {
   transform: scaleY(-1);
 }
+
+.lab-image[data-effect="glow"] {
+  filter: drop-shadow(0 0 12px #ffc94a) drop-shadow(0 0 5px #ffd97d);
+}
+
+.lab-image[data-effect="shadow"] {
+  filter: drop-shadow(5px 5px 3px #090b0d);
+}
+
+.lab-image[data-effect="bold-shadow"] {
+  filter: drop-shadow(9px 9px 0 #000);
+}
+
+.lab-image[data-effect="drop-shadow"] {
+  filter: drop-shadow(8px 12px 7px rgb(0 0 0 / 80%));
+}
+
+.lab-image[data-effect="blur"] {
+  filter: blur(4px);
+}
