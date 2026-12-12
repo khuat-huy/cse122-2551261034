@@ -51,3 +51,32 @@ body {
   font-size: clamp(1.25rem, 4vw, 1.5rem);
   line-height: 1.2;
 }
+
+.danh-sach {
+  display: grid;
+  gap: 14px;
+}
+
+.the {
+  padding: 16px 20px;
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  background: var(--the);
+}
+
+.the h2 {
+  margin: 0 0 6px;
+  color: var(--nhan);
+  font-size: 1rem;
+}
+
+.the p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.trang-thai {
+  margin: 12px 0 0;
+  color: var(--chu-phu);
+  font-size: 0.875rem;
+}
