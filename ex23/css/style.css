@@ -65,3 +65,13 @@ body {
   height: 180px;
   object-fit: cover;
 }
+
+.lop-phu {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 20px 14px 8px;
+  background: linear-gradient(to bottom, transparent, var(--lop-phu));
+  color: var(--chu-anh);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
