@@ -91,3 +91,59 @@
   background: rgb(0 0 0 / 18%);
   text-decoration: underline;
 }
+
+.main h2 {
+  margin: 0 0 12px;
+  color: var(--heading);
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.submenu {
+  padding: 9px 16px;
+  border-radius: 6px;
+  background: var(--yellow);
+  color: var(--on-yellow);
+}
+
+.submenu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin: 0;
+  padding-left: 16px;
+}
+
+.submenu a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.submenu a:hover,
+.submenu a:focus-visible {
+  text-decoration: underline;
+}
+
+.exercise {
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.exercise p {
+  margin: 10px 0;
+}
+
+.welcome {
+  text-align: center;
+}
+
+.string-task:not(:target) {
+  display: none;
+}
+
+.string-task h3 {
+  margin: 0;
+}
