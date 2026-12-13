@@ -110,3 +110,26 @@ body {
   font-size: 0.9375rem;
   list-style: none;
 }
+
+.plan-button {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--button);
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 180ms ease;
+}
+
+.plan-button:hover {
+  background: var(--button-hover);
+}
+
+.plan-button:focus-visible {
+  outline: 2px solid var(--badge-ink);
+  outline-offset: 3px;
+}
