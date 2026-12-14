@@ -1,11 +1,20 @@
+:root {
+  --bg-page: #faf3e0;
+  --surface: #ffffff;
+  --surface-alt: #fdf8ef;
+  --text-main: #000000;
+  --color-primary: #e65100;
+  --color-border: #e0d6c2;
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  background: #faf3e0;
-  color: #000;
+  background: var(--bg-page);
+  color: var(--text-main);
   font-family: Constantia, "Times New Roman", serif;
   font-size: 16px;
 }
@@ -18,7 +27,7 @@ body {
 
 h1 {
   margin: 0 0 22px;
-  color: #e65100;
+  color: var(--color-primary);
   font-size: 26px;
   text-align: center;
 }
@@ -38,7 +47,7 @@ h1 {
 
 .food-table {
   width: 100%;
-  background: #ffffff;
+  background: var(--surface);
   border-collapse: collapse;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
@@ -46,12 +55,12 @@ h1 {
 .food-table th,
 .food-table td {
   padding: 9px 12px;
-  border-bottom: 1px solid #e0d6c2;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .food-table thead th {
-  background: #e65100;
-  color: #ffffff;
+  background: var(--color-primary);
+  color: var(--surface);
   font-weight: 700;
   text-align: left;
 }
@@ -63,11 +72,11 @@ h1 {
 }
 
 .food-table tbody tr:nth-child(odd) {
-  background: #ffffff;
+  background: var(--surface);
 }
 
 .food-table tbody tr:nth-child(even) {
-  background: #fdf8ef;
+  background: var(--surface-alt);
 }
 
 @media (max-width: 600px) {

@@ -1,3 +1,10 @@
+:root {
+  --bg-page: #f2f2f2;
+  --card-bg: linear-gradient(160deg, #c9a227, #a8861b);
+  --text-light: #ffffff;
+  --border-image: rgba(255, 255, 255, 0.85);
+}
+
 * {
   box-sizing: border-box;
 }
@@ -6,7 +13,7 @@ body {
   min-height: 100vh;
   margin: 0;
   padding: 16px;
-  background-color: #f2f2f2;
+  background-color: var(--bg-page);
   font-family: "Times New Roman", serif;
 }
 
@@ -19,14 +26,14 @@ body {
 .tour-card {
   width: min(820px, 100%);
   padding: 28px 36px;
-  background: linear-gradient(160deg, #c9a227, #a8861b);
+  background: var(--card-bg);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
-  color: #fff;
+  color: var(--text-light);
 }
 
 .tour-card h1 {
   margin: 0 0 8px;
-  color: #fff;
+  color: var(--text-light);
   font-size: 26px;
   text-align: center;
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
