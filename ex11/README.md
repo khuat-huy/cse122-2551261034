@@ -17,9 +17,14 @@ ex11/
 │   ├── 3-thac-ban-gioc.jpg
 │   ├── 4-fansipan.jpg
 │   ├── 5-mekong.jpg
-│   └── 6-phong-nha.jpg
+│   ├── 6-phong-nha.jpg
+│   └── demo.png
 └── README.md
 ```
+
+## Demo
+
+![Demo Bài 11 — Thư viện ảnh Việt Nam](images/demo.png)
 
 ## Usage
 
