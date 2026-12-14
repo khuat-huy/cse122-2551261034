@@ -127,3 +127,26 @@ body {
 .lab-image[data-effect="blur"] {
   filter: blur(4px);
 }
+
+.lab-image[data-effect="wave"] {
+  filter: url("#wave");
+}
+
+.lab-image[data-effect="mask"] {
+  mask-image: radial-gradient(ellipse at center, #000 36%, transparent 74%);
+}
+
+.lab-image[data-effect="alpha"] {
+  opacity: 0.45;
+}
+
+.lab-image[data-effect="wave"],
+.lab-image[data-effect="mask"] {
+  animation: effect-fade-in 250ms ease-out;
+}
+
+@keyframes effect-fade-in {
+  from {
+    opacity: 0.55;
+  }
+}
