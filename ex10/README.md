@@ -11,8 +11,14 @@ ex10/
 ├── index.html
 ├── css/
 │   └── style.css
+├── images/
+│   └── demo.png
 └── README.md
 ```
+
+## Demo
+
+![Demo Bài 10 — Trang biểu mẫu liên hệ](images/demo.png)
 
 ## Usage
 
