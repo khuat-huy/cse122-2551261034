@@ -19,7 +19,7 @@ body {
   align-items: center;
   justify-content: center;
   background: var(--bg-page);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
 }
 
 .page {
