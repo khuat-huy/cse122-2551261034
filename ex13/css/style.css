@@ -36,3 +36,22 @@ body {
   align-items: center;
   gap: 20px;
 }
+
+.clock-panel {
+  width: 100%;
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--clock-bg);
+  border-radius: 14px;
+  box-shadow: var(--shadow-widget);
+}
+
+.clock-panel img {
+  display: block;
+  width: 32px;
+  height: 42px;
+  image-rendering: pixelated;
+}
