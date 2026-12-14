@@ -33,3 +33,30 @@
 .club-card .form-control::placeholder {
   color: var(--field-muted);
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --field-background: #17242e;
+    --field-text: #edf2f7;
+    --field-border: #667a8b;
+    --field-muted: #b6c4d1;
+    --card-surface: #233441;
+    --card-text: #edf2f7;
+    --focus-color: #80c6ff;
+  }
+
+  .club-card .form-field > .form-control {
+    background-color: var(--field-background);
+    border-color: var(--field-border);
+    color: var(--field-text);
+  }
+
+  .club-card .form-field > .form-control:user-invalid {
+    border-color: #ff8e8e;
+  }
+
+  body.bg-1 {
+    --bs-bg-1: #15212c;
+  }
+}
