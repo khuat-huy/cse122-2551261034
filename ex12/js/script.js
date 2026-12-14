@@ -3,6 +3,11 @@ const monthEl = document.getElementById("calendar-month");
 const dayEl = document.getElementById("calendar-day");
 const weekdayEl = document.getElementById("calendar-weekday");
 const greetingEl = document.getElementById("greeting");
+const formEl = document.getElementById("calendar-form");
+const dayInput = document.getElementById("day-input");
+const monthInput = document.getElementById("month-input");
+const yearInput = document.getElementById("year-input");
+const errorEl = document.getElementById("form-error");
 
 const weekdayFormatter = new Intl.DateTimeFormat("vi-VN", {
   weekday: "long",
@@ -31,6 +36,47 @@ function renderCalendar(day, month, year) {
   dayEl.textContent = String(targetDate.getDate());
   weekdayEl.textContent = formatVietnameseWeekday(targetDate);
 }
+
+function isValidCalendarDate(day, month, year) {
+  if (!Number.isInteger(day) || !Number.isInteger(month) || !Number.isInteger(year)) {
+    return false;
+  }
+  if (year < 1900 || year > 2100 || month < 1 || month > 12 || day < 1 || day > 31) {
+    return false;
+  }
+  const candidate = new Date(year, month - 1, day);
+  return (
+    candidate.getFullYear() === year &&
+    candidate.getMonth() === month - 1 &&
+    candidate.getDate() === day
+  );
+}
+
+function showFormError(message) {
+  errorEl.textContent = message;
+  errorEl.hidden = false;
+}
+
+function clearFormError() {
+  errorEl.textContent = "";
+  errorEl.hidden = true;
+}
+
+formEl.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const day = Number.parseInt(dayInput.value, 10);
+  const month = Number.parseInt(monthInput.value, 10);
+  const year = Number.parseInt(yearInput.value, 10);
+
+  if (!isValidCalendarDate(day, month, year)) {
+    showFormError("Ngày tháng năm không hợp lệ. Vui lòng kiểm tra lại.");
+    return;
+  }
+
+  clearFormError();
+  renderCalendar(day, month, year);
+});
 
 greetingEl.textContent = getTimeGreeting();
 renderCalendar(24, 12, 2026);
