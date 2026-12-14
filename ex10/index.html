@@ -26,6 +26,7 @@
                 name="fullName"
                 type="text"
                 placeholder="Nguyễn Văn An"
+                autocomplete="name"
                 required
               >
             </div>
@@ -37,6 +38,8 @@
                 name="email"
                 type="email"
                 placeholder="an.nv@tlu.edu.vn"
+                autocomplete="email"
+                inputmode="email"
                 required
               >
             </div>
@@ -50,6 +53,8 @@
                 name="phone"
                 type="tel"
                 placeholder="0987 654 321"
+                autocomplete="tel"
+                inputmode="tel"
               >
             </div>
 
@@ -75,7 +80,7 @@
           </div>
 
           <div class="checkbox-group">
-            <input id="agree" name="agree" type="checkbox" checked>
+            <input id="agree" name="agree" type="checkbox" required>
             <label for="agree">Tôi đồng ý nhận email phản hồi.</label>
           </div>
 
