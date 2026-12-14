@@ -15,6 +15,56 @@
           <div class="calendar-day" id="calendar-day">24</div>
           <div class="calendar-weekday" id="calendar-weekday">Thứ Năm</div>
         </div>
+
+        <p class="greeting" id="greeting" aria-live="polite"></p>
+
+        <form class="lookup-form" id="calendar-form" novalidate>
+          <div class="field-group">
+            <label for="day-input">Ngày</label>
+            <input
+              id="day-input"
+              name="day"
+              type="number"
+              min="1"
+              max="31"
+              value="24"
+              inputmode="numeric"
+              required
+            >
+          </div>
+
+          <div class="field-group">
+            <label for="month-input">Tháng</label>
+            <input
+              id="month-input"
+              name="month"
+              type="number"
+              min="1"
+              max="12"
+              value="12"
+              inputmode="numeric"
+              required
+            >
+          </div>
+
+          <div class="field-group">
+            <label for="year-input">Năm</label>
+            <input
+              id="year-input"
+              name="year"
+              type="number"
+              min="1900"
+              max="2100"
+              value="2026"
+              inputmode="numeric"
+              required
+            >
+          </div>
+
+          <button type="submit" class="btn-print">In lịch</button>
+        </form>
+
+        <p class="form-error" id="form-error" role="alert" hidden></p>
       </article>
     </main>
 
