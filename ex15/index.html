@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Ứng dụng máy tính bỏ túi đơn giản hỗ trợ chuột và bàn phím, tính toán biểu thức toán học an toàn."
+    >
+    <title>Ứng dụng Máy tính bỏ túi đơn giản</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <section class="calculator" aria-label="Máy tính bỏ túi">
+        <h1 class="sr-only">Ứng dụng Máy tính bỏ túi đơn giản</h1>
+
+        <div class="display" aria-live="polite">
+          <div class="expression" id="expression"></div>
+          <output class="result" id="result" for="expression">0</output>
+        </div>
+
+        <div class="keypad" role="group" aria-label="Bàn phím máy tính">
+          <button type="button" class="btn btn-clear" data-action="clear" aria-label="Xóa tất cả">C</button>
+          <button type="button" class="btn btn-op" data-action="parens" aria-label="Dấu ngoặc">( )</button>
+          <button type="button" class="btn btn-op" data-value="%" aria-label="Phần trăm">%</button>
+          <button type="button" class="btn btn-op" data-value="/" aria-label="Chia">÷</button>
+
+          <button type="button" class="btn btn-num" data-value="7">7</button>
+          <button type="button" class="btn btn-num" data-value="8">8</button>
+          <button type="button" class="btn btn-num" data-value="9">9</button>
+          <button type="button" class="btn btn-op" data-value="*" aria-label="Nhân">×</button>
+
+          <button type="button" class="btn btn-num" data-value="4">4</button>
+          <button type="button" class="btn btn-num" data-value="5">5</button>
+          <button type="button" class="btn btn-num" data-value="6">6</button>
+          <button type="button" class="btn btn-op" data-value="-" aria-label="Trừ">−</button>
+
+          <button type="button" class="btn btn-num" data-value="1">1</button>
+          <button type="button" class="btn btn-num" data-value="2">2</button>
+          <button type="button" class="btn btn-num" data-value="3">3</button>
+          <button type="button" class="btn btn-op" data-value="+" aria-label="Cộng">+</button>
+
+          <button type="button" class="btn btn-num btn-zero" data-value="0">0</button>
+          <button type="button" class="btn btn-num" data-value="." aria-label="Dấu thập phân">.</button>
+          <button type="button" class="btn btn-equal" data-action="equals" aria-label="Bằng">=</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
