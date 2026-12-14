@@ -57,3 +57,43 @@ const NATURAL_WONDERS = [
     height: 763,
   },
 ];
+
+function createWonderCard(wonder) {
+  const article = document.createElement("article");
+  article.className = "wonder-card";
+
+  const img = document.createElement("img");
+  img.src = wonder.image;
+  img.alt = wonder.alt;
+  img.width = wonder.width;
+  img.height = wonder.height;
+  img.loading = "lazy";
+
+  const body = document.createElement("div");
+  body.className = "wonder-card-body";
+
+  const heading = document.createElement("h2");
+  heading.textContent = wonder.title;
+
+  const summary = document.createElement("p");
+  summary.textContent = wonder.description;
+
+  body.append(heading, summary);
+  article.append(img, body);
+  return article;
+}
+
+function renderWonders(wonders) {
+  const grid = document.getElementById("wonder-grid");
+  if (!grid) {
+    return;
+  }
+
+  const fragment = document.createDocumentFragment();
+  wonders.forEach((wonder) => {
+    fragment.appendChild(createWonderCard(wonder));
+  });
+  grid.replaceChildren(fragment);
+}
+
+renderWonders(NATURAL_WONDERS);
