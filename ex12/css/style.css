@@ -143,3 +143,37 @@ body {
   background: var(--color-btn-hover);
   transform: translateY(-1px);
 }
+
+.field-group input:focus {
+  outline: none;
+  border-color: var(--color-blue);
+  box-shadow: 0 0 0 3px rgba(21, 101, 192, 0.16);
+}
+
+.form-error {
+  margin: 10px 0 0;
+  color: var(--color-red);
+  font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+@media (max-width: 440px) {
+  body {
+    padding: 16px 12px;
+  }
+
+  .calendar-app {
+    padding: 16px;
+  }
+
+  .lookup-form {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .btn-print {
+    width: 100%;
+    padding: 10px;
+  }
+}
