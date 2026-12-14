@@ -18,9 +18,14 @@ ex08/
 │   ├── nhac_thieu_nhi.jpg
 │   ├── nosmoke.jpg
 │   ├── Suc_khoe_03.jpg
-│   └── traucau.jpg
+│   ├── traucau.jpg
+│   └── demo.png
 └── README.md
 ```
+
+## Demo
+
+![Demo Bài 08 — Cổng thông tin chuyên mục](images/demo.png)
 
 ## Usage
 

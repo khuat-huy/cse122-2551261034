@@ -12,7 +12,8 @@ ex07/
 ├── css/
 │   └── style.css
 ├── images/
-│   └── DoubleRich.jpg
+│   ├── DoubleRich.jpg
+│   └── demo.png
 └── README.md
 ```
 
@@ -20,9 +21,9 @@ ex07/
 
 Mở `ex07/index.html` trên trình duyệt hoặc chạy qua VS Code Live Server.
 
-## Preview Asset
+## Demo
 
-![Sản phẩm Double Rich](images/DoubleRich.jpg)
+![Demo Bài 07 — Chương trình khuyến mãi Double Rich](images/demo.png)
 
 ## Author
 
