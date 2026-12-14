@@ -60,3 +60,8 @@
     --bs-bg-1: #15212c;
   }
 }
+
+.club-card :is(.form-control, .radio, .check, button):focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 3px;
+}
