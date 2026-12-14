@@ -4,6 +4,7 @@ const minuteTensEl = document.getElementById("minute-tens");
 const minuteOnesEl = document.getElementById("minute-ones");
 const secondTensEl = document.getElementById("second-tens");
 const secondOnesEl = document.getElementById("second-ones");
+const greetingEl = document.getElementById("greeting");
 
 function setDigitImage(imgEl, digit) {
   const src = `images/0${digit}.gif`;
@@ -26,4 +27,24 @@ function renderClock(now = new Date()) {
   setDigitPair(secondTensEl, secondOnesEl, now.getSeconds());
 }
 
-renderClock();
+function getTimeGreeting(hour) {
+  if (hour < 12) {
+    return "Chào buổi sáng";
+  }
+  if (hour <= 17) {
+    return "Chào buổi chiều";
+  }
+  return "Chào buổi tối";
+}
+
+function updateClock() {
+  const now = new Date();
+  renderClock(now);
+  const nextGreeting = getTimeGreeting(now.getHours());
+  if (greetingEl.textContent !== nextGreeting) {
+    greetingEl.textContent = nextGreeting;
+  }
+}
+
+updateClock();
+setInterval(updateClock, 1000);
