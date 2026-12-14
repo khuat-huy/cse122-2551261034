@@ -62,3 +62,39 @@ body {
   font-size: 13.5px;
   font-style: italic;
 }
+
+.wonder-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 20px 24px 26px;
+}
+
+.wonder-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--surface);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.wonder-card-body {
+  padding: 12px 14px 14px;
+}
+
+.wonder-card h2 {
+  margin: 0 0 6px;
+  color: var(--color-green-dark);
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.wonder-card p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
