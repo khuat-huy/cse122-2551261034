@@ -19,7 +19,10 @@ cse122-2551261034/
 ├── ex08/   # Bài 08: Ai? Cái gì? Ở đâu? (Sidebar Navigation & Anchor Sections)
 ├── ex09/   # Bài 09: Hồ sơ cá nhân trực tuyến (CV Online Layout)
 ├── ex10/   # Bài 10: Biểu mẫu liên hệ khách hàng (HTML5 Form & 2-Column Grid)
-└── ex11/   # Bài 11: Thư viện ảnh Việt Nam (3-Column Grid & Figure/Figcaption)
+├── ex11/   # Bài 11: Thư viện ảnh Việt Nam (3-Column Grid & Figure/Figcaption)
+├── ex12/   # Bài 12: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm (JavaScript Date & Intl)
+├── ex13/   # Bài 13: Đồng hồ số điện tử thời gian thực (setInterval & LED GIFs)
+└── ex14/   # Bài 14: Trang chuyên đề 6 Kỳ quan thiên nhiên Việt Nam (Dynamic JS Grid)
 ```
 
 ## Preview
@@ -29,6 +32,15 @@ cse122-2551261034/
 
 ### Bài 11 — Thư viện ảnh Việt Nam
 ![Demo Bài 11](ex11/images/demo.png)
+
+### Bài 12 — Ứng dụng In lịch tờ
+![Demo Bài 12](ex12/images/demo.png)
+
+### Bài 13 — Đồng hồ số điện tử thời gian thực
+![Demo Bài 13](ex13/images/demo.png)
+
+### Bài 14 — 6 Kỳ quan thiên nhiên Việt Nam
+![Demo Bài 14](ex14/images/demo.png)
 
 ## Usage
 
