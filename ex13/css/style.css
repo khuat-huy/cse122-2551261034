@@ -87,3 +87,28 @@ body {
   font-weight: 500;
   line-height: 1.25;
 }
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .clock-panel {
+    padding: 18px 14px;
+    gap: 5px;
+  }
+
+  .clock-panel img {
+    width: 24px;
+    height: 32px;
+  }
+
+  .greeting-box {
+    width: 100%;
+    padding: 12px 20px;
+  }
+
+  .greeting {
+    font-size: 24px;
+  }
+}
