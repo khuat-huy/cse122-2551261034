@@ -22,6 +22,14 @@ cse122-2551261034/
 └── ex11/   # Bài 11: Thư viện ảnh Việt Nam (3-Column Grid & Figure/Figcaption)
 ```
 
+## Preview
+
+### Bài 10 — Biểu mẫu liên hệ khách hàng
+![Demo Bài 10](ex10/images/demo.png)
+
+### Bài 11 — Thư viện ảnh Việt Nam
+![Demo Bài 11](ex11/images/demo.png)
+
 ## Usage
 
 1. Clone the repository:
