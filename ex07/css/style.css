@@ -1,3 +1,27 @@
+:root {
+  --bg-page: linear-gradient(180deg, #eef2f6, #e7ebef);
+  --surface: #ffffff;
+  --text-main: #111827;
+  --color-primary: #c8102e;
+  --color-banner-bg: #fbe3e8;
+  --color-banner-text: #c8102e;
+  --color-divider: #e7e8ea;
+  --shadow-card: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: linear-gradient(180deg, #0f172a, #111827);
+    --surface: #1e293b;
+    --text-main: #f1f5f9;
+    --color-primary: #e11d48;
+    --color-banner-bg: #4c1d2b;
+    --color-banner-text: #fda4af;
+    --color-divider: #334155;
+    --shadow-card: 0 12px 30px rgba(0, 0, 0, 0.45);
+  }
+}
+
 * {
   box-sizing: border-box;
 }
@@ -5,24 +29,24 @@
 body {
   margin: 0;
   padding: 32px 16px;
-  background: linear-gradient(180deg, #eef2f6, #e7ebef);
-  color: #000;
+  background: var(--bg-page);
+  color: var(--text-main);
   font-family: Tahoma, Verdana, "Segoe UI", sans-serif;
   font-size: 14.5px;
   line-height: 1.55;
 }
 
-.khung-km {
+.promo-frame {
   width: 860px;
   max-width: 100%;
   margin: 0 auto;
-  background: #ffffff;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
 }
 
 header {
   padding: 14px;
-  background: #c8102e;
+  background: var(--color-primary);
   color: #ffffff;
   text-align: center;
 }
@@ -33,55 +57,56 @@ header h1 {
   line-height: 1.2;
 }
 
-.dai-phu {
+.sub-banner {
+  margin: 0;
   padding: 7px;
-  background: #fbe3e8;
-  color: #c8102e;
+  background: var(--color-banner-bg);
+  color: var(--color-banner-text);
   font-size: 16px;
   font-weight: 700;
   line-height: 1.2;
   text-align: center;
 }
 
-.noidung {
+.content {
   display: grid;
   grid-template-columns: 1fr 1px 1fr;
   align-items: start;
   min-height: 514px;
 }
 
-.cot-phai {
-  grid-column: 3;
-  grid-row: 1;
-  padding: 20px 20px 0 0;
-}
-
-.cot-trai {
+.col-left {
   grid-column: 1;
   grid-row: 1;
-  align-self: end;
-  padding: 0 0 16px;
+  padding: 20px 20px 16px 0;
 }
 
-.vach-doc {
+.divider {
   grid-column: 2;
   grid-row: 1;
+  align-self: stretch;
   width: 1px;
-  height: 290px;
-  margin-top: 22px;
-  background: #e7e8ea;
+  margin: 20px 0;
+  background: var(--color-divider);
 }
 
-.anh-san-pham {
+.col-right {
+  grid-column: 3;
+  grid-row: 1;
+  align-self: end;
+  padding: 20px 20px 16px 0;
+}
+
+.product-img {
   float: right;
   width: 180px;
   height: auto;
-  margin: 0 0 8px 6px;
+  margin: 0 0 8px 12px;
 }
 
 h2 {
   margin: 0 0 6px 35px;
-  color: #c8102e;
+  color: var(--color-primary);
   font-size: 15px;
   font-weight: 700;
   line-height: 1.2;
@@ -93,31 +118,31 @@ ul {
 }
 
 @media (max-width: 900px) {
-  .noidung {
+  .content {
     grid-template-columns: 1fr;
     min-height: 0;
   }
 
-  .vach-doc {
+  .divider {
     display: none;
   }
 
-  .cot-phai,
-  .cot-trai {
+  .col-left,
+  .col-right {
     grid-column: 1;
     grid-row: auto;
     padding: 0 20px 16px;
   }
 
-  .cot-phai {
+  .col-left {
     padding-top: 20px;
   }
 
-  .cot-trai {
+  .col-right {
     align-self: auto;
   }
 
-  .anh-san-pham {
+  .product-img {
     float: none;
     display: block;
     margin: 0 auto 12px;
@@ -125,5 +150,9 @@ ul {
 
   h2 {
     margin-left: 0;
+  }
+
+  ul {
+    padding-left: 20px;
   }
 }
