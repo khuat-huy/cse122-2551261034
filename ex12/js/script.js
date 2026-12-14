@@ -1,3 +1,4 @@
+const sheetEl = document.getElementById("calendar-result");
 const yearEl = document.getElementById("calendar-year");
 const monthEl = document.getElementById("calendar-month");
 const dayEl = document.getElementById("calendar-day");
@@ -24,17 +25,38 @@ function getTimeGreeting(date = new Date()) {
   return "Chào buổi tối!";
 }
 
+function updateGreeting() {
+  const nextGreeting = getTimeGreeting();
+  if (greetingEl.textContent !== nextGreeting) {
+    greetingEl.textContent = nextGreeting;
+  }
+}
+
 function formatVietnameseWeekday(date) {
   const raw = weekdayFormatter.format(date);
   return raw.charAt(0).toUpperCase() + raw.slice(1);
 }
 
-function renderCalendar(day, month, year) {
-  const targetDate = new Date(year, month - 1, day);
+function applySheetContent(targetDate) {
   yearEl.textContent = String(targetDate.getFullYear());
   monthEl.textContent = `Tháng ${targetDate.getMonth() + 1}`;
   dayEl.textContent = String(targetDate.getDate());
   weekdayEl.textContent = formatVietnameseWeekday(targetDate);
+}
+
+function renderCalendar(day, month, year, animate = false) {
+  const targetDate = new Date(year, month - 1, day);
+
+  if (!animate) {
+    applySheetContent(targetDate);
+    return;
+  }
+
+  sheetEl.classList.add("is-updating");
+  window.setTimeout(() => {
+    applySheetContent(targetDate);
+    sheetEl.classList.remove("is-updating");
+  }, 140);
 }
 
 function isValidCalendarDate(day, month, year) {
@@ -75,8 +97,9 @@ formEl.addEventListener("submit", (event) => {
   }
 
   clearFormError();
-  renderCalendar(day, month, year);
+  renderCalendar(day, month, year, true);
 });
 
-greetingEl.textContent = getTimeGreeting();
+updateGreeting();
+window.setInterval(updateGreeting, 60000);
 renderCalendar(24, 12, 2026);
