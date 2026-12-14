@@ -1,0 +1,37 @@
+# CSE122 - Web Programming Exercises (`2551261034`)
+
+## Description
+
+Repository storing practical HTML5 & CSS3 web programming exercises for course **CSE122** at Thuy Loi University (TLU). Each exercise is organized into a standardized `exNN/` directory with semantic HTML, external CSS (`css/style.css`), local image assets (`images/`), and dedicated documentation (`README.md`).
+
+## Project Structure
+
+```text
+cse122-2551261034/
+├── README.md
+├── ex01/   # Bài 01: Bốn mùa (Typography & Poem Card)
+├── ex02/   # Bài 02: Hành trình Trung Hoa (Float Image Layout)
+├── ex03/   # Bài 03: Vịnh Hạ Long (Drop Cap & Figure/Figcaption)
+├── ex04/   # Bài 04: Đà Nẵng – Thành phố đáng sống (Banner & Article)
+├── ex05/   # Bài 05: Công ty Hoa tươi Nhân Ái (Grid & Custom Lists)
+├── ex06/   # Bài 06: Các món ngon Hà Nội (Styled HTML Table)
+├── ex07/   # Bài 07: Chương trình khuyến mãi Double Rich (2-Column Grid & Dark Mode)
+├── ex08/   # Bài 08: Ai? Cái gì? Ở đâu? (Sidebar Navigation & Anchor Sections)
+├── ex09/   # Bài 09: Hồ sơ cá nhân trực tuyến (CV Online Layout)
+├── ex10/   # Bài 10: Biểu mẫu liên hệ khách hàng (HTML5 Form & 2-Column Grid)
+└── ex11/   # Bài 11: Thư viện ảnh Việt Nam (3-Column Grid & Figure/Figcaption)
+```
+
+## Usage
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/khuat-huy/cse122-2551261034.git
+   ```
+2. Open any exercise folder (`ex01/` – `ex11/`) and launch `index.html` directly in a modern web browser or via VS Code **Live Server**.
+
+## Author
+
+- **Name:** Khuất Quang Huy (`khuat-huy`)
+- **Student ID:** 2551261034
+- **Course:** CSE122 — Lập trình Web (TLU)
