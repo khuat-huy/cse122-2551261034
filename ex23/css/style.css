@@ -75,3 +75,19 @@ body {
   font-size: 0.875rem;
   font-weight: 600;
 }
+
+.o-anh img {
+  transition: transform var(--thoi-gian) ease;
+}
+
+@media (hover: hover) {
+  .o-anh:hover img {
+    transform: scale(1.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --thoi-gian: 0ms;
+  }
+}
