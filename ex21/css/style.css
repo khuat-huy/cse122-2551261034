@@ -147,3 +147,20 @@
 .string-task h3 {
   margin: 0;
 }
+
+.ads {
+  grid-area: qc;
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: 14px;
+  padding: 16px 10px;
+}
+
+.ads img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
