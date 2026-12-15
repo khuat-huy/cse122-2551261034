@@ -133,3 +133,19 @@ body {
   outline: 2px solid var(--badge-ink);
   outline-offset: 3px;
 }
+
+.plan.hot {
+  border: 2px solid var(--indigo);
+  padding: 23px 21px;
+  box-shadow: 0 12px 30px rgba(79, 70, 229, 0.22);
+  transform: translateY(-10px);
+}
+
+.plan.hot .plan-button {
+  background: var(--indigo);
+  color: var(--on-accent);
+}
+
+.plan.hot .plan-button:hover {
+  background: var(--indigo-hover);
+}
