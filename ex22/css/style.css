@@ -116,3 +116,18 @@ body {
   outline: 2px solid var(--nhan);
   outline-offset: 4px;
 }
+
+body,
+.the,
+.cong-gat {
+  transition: background-color var(--thoi-gian) ease, border-color var(--thoi-gian) ease, color var(--thoi-gian) ease;
+}
+
+.the h2,
+.trang-thai {
+  transition: color var(--thoi-gian) ease;
+}
+
+.cong-gat::before {
+  transition: transform var(--thoi-gian) ease;
+}
