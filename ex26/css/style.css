@@ -65,3 +65,18 @@
   outline: 2px solid var(--focus-color);
   outline-offset: 3px;
 }
+
+.club-card .form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  row-gap: 0.5rem;
+}
+
+#ketQua {
+  overflow-wrap: anywhere;
+}
+
+#ketQua[hidden] {
+  display: none;
+}
