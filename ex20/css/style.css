@@ -150,3 +150,33 @@ body {
     opacity: 0.55;
   }
 }
+
+@media (max-width: 520px) {
+  body {
+    padding: 12px;
+  }
+
+  .effect-lab {
+    padding: 16px 12px;
+  }
+
+  .khung-anh {
+    padding: 14px;
+  }
+
+  .thanh-nut button {
+    padding-inline: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lab-image,
+  .thanh-nut button {
+    transition: none;
+  }
+
+  .lab-image[data-effect="wave"],
+  .lab-image[data-effect="mask"] {
+    animation: none;
+  }
+}
