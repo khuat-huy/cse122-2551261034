@@ -80,3 +80,9 @@
 #ketQua[hidden] {
   display: none;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .club-card :is(.form-control, .radio, .check, button) {
+    transition: none;
+  }
+}
