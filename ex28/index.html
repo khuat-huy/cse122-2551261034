@@ -53,26 +53,26 @@
     </div>
 
     <div class="d-flex justify-content-center mt-9">
-      <ul class="nav nav-pills">
-        <li class="nav-item">
-          <button class="nav-link active" type="button" id="tab-1" data-bs-toggle="tab" data-bs-target="#t1">Giới thiệu</button>
+      <ul class="nav nav-pills" role="tablist" aria-label="Thông tin hành trình">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" type="button" id="tab-1" data-bs-toggle="tab" data-bs-target="#t1" role="tab" aria-controls="t1" aria-selected="true">Giới thiệu</button>
         </li>
-        <li class="nav-item">
-          <button class="nav-link" type="button" id="tab-2" data-bs-toggle="tab" data-bs-target="#t2">Lịch trình</button>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" type="button" id="tab-2" data-bs-toggle="tab" data-bs-target="#t2" role="tab" aria-controls="t2" aria-selected="false" tabindex="-1">Lịch trình</button>
         </li>
-        <li class="nav-item">
-          <button class="nav-link" type="button" id="tab-3" data-bs-toggle="tab" data-bs-target="#t3">Chi phí</button>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" type="button" id="tab-3" data-bs-toggle="tab" data-bs-target="#t3" role="tab" aria-controls="t3" aria-selected="false" tabindex="-1">Chi phí</button>
         </li>
       </ul>
     </div>
     <div class="tab-content bg-body border p-7 mt-5 rounded shadow-sm">
-      <div class="tab-pane show active" id="t1">
+      <div class="tab-pane show active" id="t1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
         <p class="mb-0">Hành trình khám phá các danh thắng nổi tiếng Việt Nam với dịch vụ tiêu chuẩn 4 sao.</p>
       </div>
-      <div class="tab-pane" id="t2">
+      <div class="tab-pane" id="t2" role="tabpanel" aria-labelledby="tab-2" tabindex="0">
         <p class="mb-0">Ngày 1: Hà Nội - Hạ Long. Ngày 2: Quảng Bình - Sơn Đoòng. Ngày 3: Cao Bằng - Bản Giốc.</p>
       </div>
-      <div class="tab-pane" id="t3">
+      <div class="tab-pane" id="t3" role="tabpanel" aria-labelledby="tab-3" tabindex="0">
         <p class="mb-0">Trọn gói 4.900.000đ/người (đã bao gồm vé tham quan, khách sạn và xe đưa đón).</p>
       </div>
     </div>
