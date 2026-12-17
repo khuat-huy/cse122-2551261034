@@ -149,3 +149,23 @@ body {
 .plan.hot .plan-button:hover {
   background: var(--indigo-hover);
 }
+
+.demo-note {
+  width: min(360px, calc(100% - 32px));
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+
+.demo-note h2 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.demo-note p {
+  margin: 8px 0 16px;
+  color: var(--muted);
+}
