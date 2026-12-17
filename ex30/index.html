@@ -100,5 +100,21 @@
       </main>
     </div>
   </div>
+
+  <dialog class="dialog" id="assignment-dialog" aria-labelledby="assignment-title">
+    <form id="assignment-form">
+      <div class="dialog-header">
+        <h4 class="dialog-title" id="assignment-title">Thêm bài tập</h4>
+      </div>
+      <div class="dialog-body form-field">
+        <label class="form-label" for="assignment-name">Tên bài tập</label>
+        <input class="form-control" id="assignment-name" name="assignment-name" maxlength="100" required autofocus>
+      </div>
+      <div class="dialog-footer">
+        <button class="btn-solid theme-secondary" id="cancel-assignment" type="button">Hủy</button>
+        <button class="btn-solid theme-primary" type="submit">Thêm bài tập</button>
+      </div>
+    </form>
+  </dialog>
 </body>
 </html>
