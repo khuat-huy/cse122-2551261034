@@ -9,3 +9,13 @@ body {
   font-family: "Times New Roman", Times, serif;
   font-size: 16px;
 }
+
+.destination {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  align-items: start;
+  gap: 28px;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
