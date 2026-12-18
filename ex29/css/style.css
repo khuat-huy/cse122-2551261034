@@ -6,3 +6,16 @@
   flex-wrap: wrap;
   gap: 0.75rem;
 }
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.table-responsive .table {
+  min-width: 620px;
+  margin-bottom: 0;
+}
+
+.table-responsive :is(th, td) {
+  white-space: nowrap;
+}
