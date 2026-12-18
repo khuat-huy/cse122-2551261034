@@ -1,3 +1,20 @@
+:root {
+  --page-bg: #fcfdfd;
+  --text: #f1f4f6;
+  --lab-bg: #0a0f13;
+  --image-frame-bg: #1c2226;
+  --caption-fallback: #e6bf51;
+  --gold-start: #dcae28;
+  --gold-highlight: #fff0b3;
+  --gold-end: #ca8b12;
+  --button-border: #34414a;
+  --button-bg: #202b32;
+  --button-hover-bg: #30414d;
+  --button-active-bg: #0d6efd;
+  --button-active-text: #fff;
+  --focus-ring: #ffe08a;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -5,8 +22,8 @@
 body {
   margin: 0;
   padding: 28px 16px;
-  background: #fcfdfd;
-  color: #f1f4f6;
+  background: var(--page-bg);
+  color: var(--text);
   font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -14,7 +31,7 @@ body {
   max-width: 860px;
   margin: 0 auto;
   padding: 24px;
-  background: #0a0f13;
+  background: var(--lab-bg);
 }
 
 .khung-anh {
@@ -22,7 +39,7 @@ body {
   margin: 0 auto 24px;
   padding: 20px;
   border-radius: 12px;
-  background: #1c2226;
+  background: var(--image-frame-bg);
 }
 
 .lab-image {
@@ -37,7 +54,7 @@ body {
 .khung-anh figcaption {
   width: fit-content;
   margin: 14px auto 0;
-  color: #e6bf51;
+  color: var(--caption-fallback);
   font-size: 28px;
   font-style: italic;
   text-align: center;
@@ -46,7 +63,7 @@ body {
 
 @supports (background-clip: text) {
   .khung-anh figcaption {
-    background-image: linear-gradient(110deg, #dcae28, #fff0b3 50%, #ca8b12);
+    background-image: linear-gradient(110deg, var(--gold-start), var(--gold-highlight) 50%, var(--gold-end));
     background-clip: text;
     color: transparent;
   }
@@ -63,9 +80,9 @@ body {
 
 .thanh-nut button {
   padding: 8px 16px;
-  border: 1px solid #34414a;
+  border: 1px solid var(--button-border);
   border-radius: 8px;
-  background: #202b32;
+  background: var(--button-bg);
   color: inherit;
   font: inherit;
   line-height: 1.25;
@@ -74,17 +91,17 @@ body {
 }
 
 .thanh-nut button:hover {
-  background: #30414d;
+  background: var(--button-hover-bg);
 }
 
 .thanh-nut button[aria-pressed="true"] {
-  border-color: #0d6efd;
-  background: #0d6efd;
-  color: #fff;
+  border-color: var(--button-active-bg);
+  background: var(--button-active-bg);
+  color: var(--button-active-text);
 }
 
 .thanh-nut button:focus-visible {
-  outline: 2px solid #ffe08a;
+  outline: 2px solid var(--focus-ring);
   outline-offset: 3px;
 }
 
@@ -178,5 +195,14 @@ body {
   .lab-image[data-effect="wave"],
   .lab-image[data-effect="mask"] {
     animation: none;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page-bg: #10161c;
+    --button-border: #4a5b68;
+    --button-hover-bg: #354956;
   }
 }
