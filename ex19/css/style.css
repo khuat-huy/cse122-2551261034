@@ -19,3 +19,11 @@ body {
   margin: 0 auto;
   padding: 24px;
 }
+
+.destination-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgb(0 0 0 / 20%);
+}
