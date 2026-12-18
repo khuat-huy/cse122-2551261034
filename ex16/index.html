@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Ứng dụng quản lý danh sách việc cần làm (To-do List) với tính năng thêm, xóa, đánh dấu hoàn thành và đếm tự động."
+    >
+    <title>Danh sách việc cần làm</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <article class="todo-app">
+        <header class="app-header">
+          <h1>Danh sách việc cần làm</h1>
+          <p>
+            Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng
+            JavaScript.
+          </p>
+        </header>
+
+        <form class="todo-form" id="todo-form">
+          <label class="sr-only" for="todo-input">Công việc mới</label>
+          <input
+            id="todo-input"
+            name="todo"
+            type="text"
+            placeholder="Hoàn thành bài tập Lập trình Web"
+            autocomplete="off"
+            required
+          >
+          <button type="submit" class="btn-add">Thêm</button>
+        </form>
+
+        <ul class="todo-list" id="todo-list"></ul>
+
+        <footer class="todo-footer" id="todo-footer" aria-live="polite">
+          Còn 2 việc chưa hoàn thành
+        </footer>
+      </article>
+    </main>
+  </body>
+</html>
