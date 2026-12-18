@@ -131,3 +131,19 @@ body,
 .cong-gat::before {
   transition: transform var(--thoi-gian) ease;
 }
+
+@media (max-width: 420px) {
+  .trang {
+    padding: 20px 14px;
+  }
+
+  .the {
+    padding: 14px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --thoi-gian: 0ms;
+  }
+}
