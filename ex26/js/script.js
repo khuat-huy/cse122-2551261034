@@ -8,5 +8,11 @@ if (form instanceof HTMLFormElement && result) {
       form.reportValidity();
       return;
     }
+
+    const data = new FormData(form);
+    const name = String(data.get("hoTen") ?? "").trim();
+    const studentId = String(data.get("maSv") ?? "").trim();
+    const className = String(data.get("lop") ?? "");
+    const skill = String(data.get("kn") ?? "");
   });
 }
