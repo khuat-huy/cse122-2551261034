@@ -14,3 +14,14 @@ ex24/
 └── css/
     └── style.css
 ```
+
+## Design Specs
+
+| Thành phần | Thông số |
+| --- | --- |
+| Lưới | `repeat(3, 1fr)` |
+| Thẻ gói | Flexbox dọc, danh sách quyền lợi dùng `flex: 1` để nút ở đáy |
+| Gói Pro | Viền `2px solid #4f46e5`, nâng `translateY(-10px)`, bóng `rgba(79, 70, 229, 0.22)` |
+| Nút Pro | Nền `#4f46e5`, chữ trắng |
+| Màn hình ≤ 768px | Một cột, bỏ nâng gói Pro |
+| Tùy chọn hệ thống | Chế độ tối và giảm chuyển động |
