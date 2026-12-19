@@ -27,3 +27,11 @@ body {
   border-radius: 8px;
   box-shadow: 0 8px 20px rgb(0 0 0 / 20%);
 }
+
+.destination-article h1 {
+  margin: 0 0 14px;
+  color: #c9a227;
+  font-size: 28px;
+  line-height: 1.2;
+  text-shadow: 1px 1px 0 #fff0b3, 2px 3px 4px rgb(0 0 0 / 26%);
+}
