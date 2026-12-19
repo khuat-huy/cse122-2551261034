@@ -169,3 +169,18 @@ body {
   margin: 8px 0 16px;
   color: var(--muted);
 }
+
+@media (max-width: 768px) {
+  .pricing {
+    max-width: 480px;
+    padding-inline: 16px;
+  }
+
+  .plans {
+    grid-template-columns: 1fr;
+  }
+
+  .plan.hot {
+    transform: none;
+  }
+}
