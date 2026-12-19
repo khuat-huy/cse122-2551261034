@@ -103,3 +103,14 @@ body {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --nen: #0f172a;
+    --chu: #f1f5f9;
+    --chu-phu: #cbd5e1;
+    --nen-anh: #1e293b;
+    --bong: 0 8px 16px rgb(0 0 0 / 35%);
+  }
+}
