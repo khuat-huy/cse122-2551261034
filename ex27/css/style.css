@@ -12,3 +12,25 @@
 .card-body .card-text {
   margin-bottom: 0.75rem;
 }
+
+:root {
+  color-scheme: light;
+  --focus-color: #005fae;
+  --resting-page: #f3f5f6;
+  --resting-text: #1c262e;
+}
+
+body.bg-1 {
+  --bs-bg-1: var(--resting-page);
+  color: var(--resting-text);
+}
+
+main :is(button, summary):focus-visible,
+.dialog button:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 3px;
+}
+
+.dialog-body {
+  overflow-wrap: anywhere;
+}
