@@ -79,3 +79,35 @@ body {
   border-radius: 6px;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
 }
+
+.specialty-box {
+  padding: 18px 24px 22px;
+  border: 1.5px solid var(--border-box);
+  border-radius: 10px;
+  background: var(--surface-box);
+}
+
+.specialty-box h2 {
+  margin: 0 0 12px;
+  color: var(--color-green);
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 700;
+}
+
+.specialty-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.specialty-list li {
+  padding-left: 22px;
+  background: url("../images/arrow-icon.png") no-repeat left 8px;
+  background-size: 12px 8px;
+  font-size: 15px;
+  line-height: 1.55;
+}
