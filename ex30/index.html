@@ -123,5 +123,25 @@
     </form>
   </dialog>
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module">
+    const dialog = document.getElementById("assignment-dialog");
+    const openButton = document.getElementById("add-assignment");
+    const form = document.getElementById("assignment-form");
+    const input = document.getElementById("assignment-name");
+    const list = document.getElementById("assignment-list");
+    const section = document.getElementById("new-assignments");
+    const status = document.getElementById("assignment-status");
+
+    if (typeof dialog?.showModal === "function") {
+      openButton?.addEventListener("click", () => {
+        form?.reset();
+        input?.setCustomValidity("");
+        dialog.showModal();
+      });
+      document.getElementById("cancel-assignment")?.addEventListener("click", () => dialog.close());
+    } else if (openButton) {
+      openButton.disabled = true;
+    }
+  </script>
 </body>
 </html>
