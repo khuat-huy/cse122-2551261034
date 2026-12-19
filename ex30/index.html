@@ -139,6 +139,28 @@
         dialog.showModal();
       });
       document.getElementById("cancel-assignment")?.addEventListener("click", () => dialog.close());
+
+      form?.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!input || !list || !section) return;
+
+        const name = input.value.trim();
+        if (!name) {
+          input.setCustomValidity("Vui lòng nhập tên bài tập.");
+          input.reportValidity();
+          return;
+        }
+
+        const item = document.createElement("li");
+        item.className = "list-group-item";
+        item.textContent = name;
+        list.append(item);
+        section.hidden = false;
+        dialog.close();
+        if (status) status.textContent = `Đã thêm bài tập: ${name}.`;
+      });
+
+      input?.addEventListener("input", () => input.setCustomValidity(""));
     } else if (openButton) {
       openButton.disabled = true;
     }
