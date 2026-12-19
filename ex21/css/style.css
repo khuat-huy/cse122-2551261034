@@ -185,3 +185,14 @@
     padding-top: 0;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --surface: #202329;
+    --page: #17191d;
+    --text: #f0f2f5;
+    --heading: #ff9695;
+    --border: #545861;
+  }
+}
