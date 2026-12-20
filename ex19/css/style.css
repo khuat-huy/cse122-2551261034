@@ -35,3 +35,23 @@ body {
   line-height: 1.2;
   text-shadow: 1px 1px 0 #fff0b3, 2px 3px 4px rgb(0 0 0 / 26%);
 }
+
+.destination-description {
+  padding: 20px;
+  border: 2px dashed #e07b00;
+  border-radius: 8px;
+  line-height: 1.75;
+  text-align: justify;
+}
+
+.destination-description p {
+  margin: 0;
+}
+
+.destination-description p + p {
+  margin-top: 14px;
+}
+
+.destination-description strong {
+  color: #c92025;
+}
