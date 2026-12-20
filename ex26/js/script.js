@@ -2,9 +2,16 @@ const form = document.getElementById("frmClb");
 const result = document.getElementById("ketQua");
 
 if (form instanceof HTMLFormElement && result) {
+  const clearResult = () => {
+    result.hidden = true;
+    result.classList.add("d-none");
+    result.textContent = "";
+  };
+
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!form.checkValidity()) {
+      clearResult();
       form.reportValidity();
       return;
     }
@@ -17,5 +24,9 @@ if (form instanceof HTMLFormElement && result) {
     result.textContent = `Đăng ký thành công: ${name} (${studentId} - ${className}) | Kỹ năng: ${skill}`;
     result.hidden = false;
     result.classList.remove("d-none");
+  });
+
+  form.addEventListener("reset", () => {
+    clearResult();
   });
 }
