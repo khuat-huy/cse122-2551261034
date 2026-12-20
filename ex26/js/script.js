@@ -14,5 +14,6 @@ if (form instanceof HTMLFormElement && result) {
     const studentId = String(data.get("maSv") ?? "").trim();
     const className = String(data.get("lop") ?? "");
     const skill = String(data.get("kn") ?? "");
+    result.textContent = `Đăng ký thành công: ${name} (${studentId} - ${className}) | Kỹ năng: ${skill}`;
   });
 }
