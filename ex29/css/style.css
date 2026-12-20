@@ -35,3 +35,43 @@
   outline: 2px solid var(--focus-color);
   outline-offset: 2px;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --focus-color: #91ccff;
+    --results-page: #17232e;
+    --results-surface: #223340;
+    --results-text: #edf4fb;
+    --results-line: #586d80;
+  }
+
+  body.bg-1 {
+    --bs-bg-1: var(--results-page);
+  }
+
+  main .card {
+    background-color: var(--results-surface);
+    color: var(--results-text);
+  }
+
+  main tbody {
+    --bs-table-bg: var(--results-surface);
+    --bs-table-color: var(--results-text);
+    --bs-table-border-color: var(--results-line);
+    --bs-table-striped-bg: #293d4d;
+    --bs-table-striped-color: var(--results-text);
+    --bs-table-hover-bg: #334b5f;
+    --bs-table-hover-color: var(--results-text);
+  }
+
+  .result-pagination .page-item:not(.active) .page-link {
+    background-color: var(--results-surface);
+    border-color: var(--results-line);
+    color: var(--focus-color);
+  }
+
+  .result-pagination .page-item.disabled .page-link {
+    color: #b7c7d4;
+  }
+}
