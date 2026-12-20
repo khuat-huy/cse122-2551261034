@@ -19,3 +19,19 @@
 .table-responsive :is(th, td) {
   white-space: nowrap;
 }
+
+:root {
+  color-scheme: light;
+  --focus-color: #005fae;
+}
+
+.result-pagination .pagination {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.table-responsive:focus-visible,
+.result-pagination .page-link:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
+}
