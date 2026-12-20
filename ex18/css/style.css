@@ -111,3 +111,32 @@ body {
   font-size: 15px;
   line-height: 1.55;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --surface-card: #0f172a;
+    --color-orange: #fb923c;
+    --color-orange-sub: #fdba74;
+    --color-green: #4ade80;
+    --surface-box: #1e293b;
+    --text-main: #f1f5f9;
+    --border-box: #4ade80;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 20px 16px 28px;
+  }
+
+  .featured-img {
+    float: none;
+    display: block;
+    margin: 0 auto 16px;
+  }
+
+  .specialty-list {
+    grid-template-columns: 1fr;
+  }
+}
