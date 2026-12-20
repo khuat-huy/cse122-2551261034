@@ -15,5 +15,7 @@ if (form instanceof HTMLFormElement && result) {
     const className = String(data.get("lop") ?? "");
     const skill = String(data.get("kn") ?? "");
     result.textContent = `Đăng ký thành công: ${name} (${studentId} - ${className}) | Kỹ năng: ${skill}`;
+    result.hidden = false;
+    result.classList.remove("d-none");
   });
 }
