@@ -25,3 +25,18 @@ ex24/
 | Nút Pro | Nền `#4f46e5`, chữ trắng |
 | Màn hình ≤ 768px | Một cột, bỏ nâng gói Pro |
 | Tùy chọn hệ thống | Chế độ tối và giảm chuyển động |
+
+## Installation
+
+```bash
+git clone https://github.com/khuat-huy/cse122-2551261034.git
+cd cse122-2551261034
+```
+
+## Usage
+
+Mở `ex24/index.html` trong trình duyệt hoặc dùng Live Server. Các nút mở một thông báo minh hoạ ngay trên trang. Ảnh demo chỉ xuất hiện trong tài liệu.
+
+## Author
+
+Khuất Quang Huy (2551261034)
