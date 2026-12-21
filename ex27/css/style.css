@@ -34,3 +34,25 @@ main :is(button, summary):focus-visible,
 .dialog-body {
   overflow-wrap: anywhere;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --focus-color: #7fc6ff;
+    --resting-page: #17232d;
+    --resting-text: #edf2f6;
+    --bs-bg-2: #223340;
+    --bs-fg-3: #bbcad6;
+  }
+
+  main .card,
+  main .accordion-item,
+  dialog.dialog {
+    color: var(--resting-text);
+    background-color: var(--bs-bg-2);
+  }
+
+  main > h2.fg-danger {
+    --bs-danger-fg: #ff929a;
+  }
+}
