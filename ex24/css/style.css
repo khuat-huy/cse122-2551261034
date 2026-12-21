@@ -184,3 +184,26 @@ body {
     transform: none;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #111827;
+    --background-start: #1b2240;
+    --card: #1e293b;
+    --text: #f1f5f9;
+    --muted: #cbd5e1;
+    --border: #475569;
+    --badge: #303861;
+    --badge-ink: #dbe2ff;
+    --button: #334155;
+    --button-hover: #475569;
+    --shadow: 0 8px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plan-button {
+    transition: none;
+  }
+}
