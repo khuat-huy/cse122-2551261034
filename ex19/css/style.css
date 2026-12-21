@@ -55,3 +55,20 @@ body {
 .destination-description strong {
   color: #c92025;
 }
+
+@media (max-width: 680px) {
+  .destination {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding: 16px;
+  }
+
+  .destination-image {
+    max-width: 300px;
+  }
+
+  .destination-description {
+    padding: 16px;
+    text-align: start;
+  }
+}
