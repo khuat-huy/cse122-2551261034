@@ -33,3 +33,32 @@ main :is(button, [role="tabpanel"]):focus-visible {
   outline: 2px solid var(--focus-color);
   outline-offset: 2px;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --focus-color: #9bd3ff;
+    --bs-bg-1: #17232d;
+    --bs-bg: #223340;
+    --bs-fg-1: #f0f4f9;
+    --bs-primary-fg: #89caff;
+  }
+
+  body.bg-1 {
+    color: var(--bs-fg-1);
+  }
+
+  main .tab-content.bg-body {
+    background-color: var(--bs-bg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-inner {
+    scroll-behavior: auto;
+  }
+
+  .tab-pane {
+    transition: none;
+  }
+}
