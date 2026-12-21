@@ -15,3 +15,23 @@ main.col {
   font-size: 1rem;
   margin: 0;
 }
+
+.dashboard-header,
+.chapter-card .list-group-item {
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.dashboard-header {
+  flex-wrap: wrap;
+}
+
+.sidebar .nav-link {
+  justify-content: flex-start;
+  text-align: left;
+}
+
+#assignment-list {
+  overflow-wrap: anywhere;
+}
