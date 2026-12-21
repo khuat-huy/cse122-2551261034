@@ -1,0 +1,17 @@
+.sidebar {
+  flex: 0 0 auto;
+  width: 230px;
+}
+
+main.col {
+  min-width: 0;
+}
+
+.progress {
+  --bs-progress-height: 6px;
+}
+
+.chapter-card .card-header {
+  font-size: 1rem;
+  margin: 0;
+}
