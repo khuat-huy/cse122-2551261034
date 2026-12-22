@@ -97,6 +97,34 @@
       const next = pagination.querySelector('[data-direction="next"]');
       const lastPage = pageLinks.length;
       let selectedPage = 1;
+
+      const setBoundary = (link, disabled, page) => {
+        if (!link) return;
+
+        link.parentElement.classList.toggle("disabled", disabled);
+        link.href = `?page=${page}`;
+        if (disabled) {
+          link.setAttribute("aria-disabled", "true");
+          link.tabIndex = -1;
+        } else {
+          link.removeAttribute("aria-disabled");
+          link.removeAttribute("tabindex");
+        }
+      };
+
+      const showPage = (page) => {
+        if (!Number.isInteger(page) || page < 1 || page > lastPage) return;
+
+        selectedPage = page;
+        for (const link of pageLinks) {
+          const active = Number(link.dataset.page) === page;
+          link.parentElement.classList.toggle("active", active);
+          if (active) link.setAttribute("aria-current", "page");
+          else link.removeAttribute("aria-current");
+        }
+        setBoundary(previous, page === 1, Math.max(1, page - 1));
+        setBoundary(next, page === lastPage, Math.min(lastPage, page + 1));
+      };
     }
   </script>
 </body>
