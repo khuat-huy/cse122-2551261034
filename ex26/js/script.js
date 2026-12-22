@@ -10,6 +10,11 @@ if (form instanceof HTMLFormElement && result) {
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
+    const requiredTextFields = form.querySelectorAll("#hoTen, #maSv");
+    for (const field of requiredTextFields) {
+      const onlyWhitespace = field.value.length > 0 && field.value.trim() === "";
+      field.setCustomValidity(onlyWhitespace ? "Vui lòng nhập nội dung hợp lệ." : "");
+    }
     if (!form.checkValidity()) {
       clearResult();
       form.reportValidity();
@@ -27,10 +32,16 @@ if (form instanceof HTMLFormElement && result) {
   });
 
   form.addEventListener("reset", () => {
+    for (const field of form.querySelectorAll("#hoTen, #maSv")) {
+      field.setCustomValidity("");
+    }
     clearResult();
   });
 
-  form.addEventListener("input", () => {
+  form.addEventListener("input", (event) => {
+    if (event.target.matches("#hoTen, #maSv")) {
+      event.target.setCustomValidity("");
+    }
     if (!result.hidden) {
       clearResult();
     }
