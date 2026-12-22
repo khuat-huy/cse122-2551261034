@@ -27,7 +27,8 @@ cse122-2551261034/
 ├── ex16/   # Bài 16: Danh sách công việc
 ├── ex17/   # Bài 17: Biểu mẫu đăng ký
 ├── ex18/   # Bài 18: Bông điên điển
-└── ex19/   # Bài 19: Mũi Né – Huyền bí và quyến rũ
+├── ex19/   # Bài 19: Mũi Né – Huyền bí và quyến rũ
+└── ex20/   # Bài 20: Phòng thí nghiệm hiệu ứng ảnh
 ```
 
 ## Preview
@@ -47,13 +48,16 @@ cse122-2551261034/
 ### Bài 14 — 6 Kỳ quan thiên nhiên Việt Nam
 ![Demo Bài 14](ex14/images/demo.png)
 
+### Bài 20 — Phòng thí nghiệm hiệu ứng ảnh
+![Demo Bài 20](ex20/images/demo.png)
+
 ## Usage
 
 1. Clone the repository:
    ```bash
    git clone https://github.com/khuat-huy/cse122-2551261034.git
    ```
-2. Open any exercise folder (`ex01/` – `ex19/`) and launch `index.html` directly in a modern web browser or via VS Code **Live Server**.
+2. Open any exercise folder (`ex01/` – `ex20/`) and launch `index.html` directly in a modern web browser or via VS Code **Live Server**.
 
 ## Author
 
