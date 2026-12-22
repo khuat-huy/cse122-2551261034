@@ -13,9 +13,17 @@ ex22/
 ├── index.html
 ├── css/
 │   └── style.css
+├── images/
+│   └── demo.png
 └── js/
     └── script.js
 ```
+
+## Demo
+
+![Giao diện tối mặc định của Bài 22](images/demo.png)
+
+Ảnh chỉ minh họa kết quả trong README. Trang bài tập được dựng hoàn toàn bằng HTML, CSS và JavaScript.
 
 ## Installation
 
