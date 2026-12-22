@@ -22,7 +22,12 @@ cse122-2551261034/
 ├── ex11/   # Bài 11: Thư viện ảnh Việt Nam (3-Column Grid & Figure/Figcaption)
 ├── ex12/   # Bài 12: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm (JavaScript Date & Intl)
 ├── ex13/   # Bài 13: Đồng hồ số điện tử thời gian thực (setInterval & LED GIFs)
-└── ex14/   # Bài 14: Trang chuyên đề 6 Kỳ quan thiên nhiên Việt Nam (Dynamic JS Grid)
+├── ex14/   # Bài 14: Trang chuyên đề 6 Kỳ quan thiên nhiên Việt Nam (Dynamic JS Grid)
+├── ex15/   # Bài 15: Máy tính
+├── ex16/   # Bài 16: Danh sách công việc
+├── ex17/   # Bài 17: Biểu mẫu đăng ký
+├── ex18/   # Bài 18: Bông điên điển
+└── ex19/   # Bài 19: Mũi Né – Huyền bí và quyến rũ
 ```
 
 ## Preview
@@ -48,7 +53,7 @@ cse122-2551261034/
    ```bash
    git clone https://github.com/khuat-huy/cse122-2551261034.git
    ```
-2. Open any exercise folder (`ex01/` – `ex11/`) and launch `index.html` directly in a modern web browser or via VS Code **Live Server**.
+2. Open any exercise folder (`ex01/` – `ex19/`) and launch `index.html` directly in a modern web browser or via VS Code **Live Server**.
 
 ## Author
 
