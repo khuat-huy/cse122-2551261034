@@ -29,4 +29,10 @@ if (form instanceof HTMLFormElement && result) {
   form.addEventListener("reset", () => {
     clearResult();
   });
+
+  form.addEventListener("input", () => {
+    if (!result.hidden) {
+      clearResult();
+    }
+  });
 }
