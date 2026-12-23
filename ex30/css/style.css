@@ -49,3 +49,75 @@ main.col {
     flex-wrap: wrap;
   }
 }
+
+:root {
+  color-scheme: light;
+  --focus-color: #005fae;
+  --sidebar-active: #006bc6;
+}
+
+.sidebar .nav-link.active.bg-primary {
+  background-color: var(--sidebar-active);
+}
+
+:is(main, dialog) :is(button, a, input):focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 3px;
+}
+
+.sidebar .nav-link:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --focus-color: #94cfff;
+    --dashboard-page: #17232e;
+    --dashboard-card: #223340;
+    --dashboard-text: #edf4fb;
+    --dashboard-muted: #bfcdda;
+    --dashboard-line: #556b7e;
+  }
+
+  body.bg-1 {
+    --bs-bg-1: var(--dashboard-page);
+    color: var(--dashboard-text);
+  }
+
+  main .card,
+  main .card .card-header,
+  main .list-group-item,
+  dialog.dialog {
+    background-color: var(--dashboard-card);
+    color: var(--dashboard-text);
+    border-color: var(--dashboard-line);
+  }
+
+  main .card .fg-3 {
+    color: var(--dashboard-muted);
+  }
+
+  main .card :is(.fg-primary, .fg-success, .fg-warning, .fg-danger) {
+    --bs-primary-fg: #8cccff;
+    --bs-success-fg: #69e2aa;
+    --bs-warning-fg: #ffd875;
+    --bs-danger-fg: #ff969f;
+  }
+
+  dialog.dialog .form-control {
+    background-color: var(--dashboard-page);
+    color: var(--dashboard-text);
+    border-color: var(--dashboard-line);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progress-bar,
+  dialog.dialog,
+  dialog.dialog::backdrop {
+    transition: none;
+    animation: none;
+  }
+}
