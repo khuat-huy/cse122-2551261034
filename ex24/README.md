@@ -15,6 +15,10 @@ ex24/
     └── style.css
 ```
 
+## Demo
+
+![Bảng giá ba cột với gói Pro nổi bật](../docs/screenshots/ex24-demo.png)
+
 ## Design Specs
 
 | Thành phần | Thông số |
