@@ -136,8 +136,18 @@
         const page = link.dataset.page
           ? Number(link.dataset.page)
           : selectedPage + (link.dataset.direction === "previous" ? -1 : 1);
+        if (page === selectedPage || page < 1 || page > lastPage) return;
+        history.pushState(null, "", `?page=${page}`);
         showPage(page);
       });
+
+      const restorePage = () => {
+        const page = Number(new URLSearchParams(location.search).get("page"));
+        showPage(Number.isInteger(page) && page >= 1 && page <= lastPage ? page : 1);
+      };
+
+      window.addEventListener("popstate", restorePage);
+      restorePage();
     }
   </script>
 </body>
