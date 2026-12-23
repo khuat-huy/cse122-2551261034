@@ -29,7 +29,8 @@ cse122-2551261034/
 ├── ex18/   # Bài 18: Bông điên điển
 ├── ex19/   # Bài 19: Mũi Né – Huyền bí và quyến rũ
 ├── ex20/   # Bài 20: Phòng thí nghiệm hiệu ứng ảnh
-└── ex21/   # Bài 21: Cổng thông tin 4 vùng với CSS Grid Areas
+├── ex21/   # Bài 21: Cổng thông tin 4 vùng với CSS Grid Areas
+└── ex22/   # Bài 22: Chuyển đổi giao diện Sáng / Tối
 ```
 
 ## Preview
@@ -55,13 +56,16 @@ cse122-2551261034/
 ### Bài 21 — Cổng thông tin 4 vùng với CSS Grid Areas
 ![Demo Bài 21](ex21/images/demo.png)
 
+### Bài 22 — Chuyển đổi giao diện Sáng / Tối
+![Demo Bài 22](ex22/images/demo.png)
+
 ## Usage
 
 1. Clone the repository:
    ```bash
    git clone https://github.com/khuat-huy/cse122-2551261034.git
    ```
-2. Open any exercise folder (`ex01/` – `ex21/`) and launch `index.html` directly in a modern web browser or via VS Code **Live Server**.
+2. Open any exercise folder (`ex01/` – `ex22/`) and launch `index.html` directly in a modern web browser or via VS Code **Live Server**.
 
 ## Author
 
