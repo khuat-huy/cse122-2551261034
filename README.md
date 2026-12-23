@@ -30,7 +30,8 @@ cse122-2551261034/
 ├── ex19/   # Bài 19: Mũi Né – Huyền bí và quyến rũ
 ├── ex20/   # Bài 20: Phòng thí nghiệm hiệu ứng ảnh
 ├── ex21/   # Bài 21: Cổng thông tin 4 vùng với CSS Grid Areas
-└── ex22/   # Bài 22: Chuyển đổi giao diện Sáng / Tối
+├── ex22/   # Bài 22: Chuyển đổi giao diện Sáng / Tối
+└── ex23/   # Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
 ```
 
 ## Preview
@@ -59,13 +60,16 @@ cse122-2551261034/
 ### Bài 22 — Chuyển đổi giao diện Sáng / Tối
 ![Demo Bài 22](ex22/images/demo.png)
 
+### Bài 23 — Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+![Demo Bài 23](ex23/images/demo.png)
+
 ## Usage
 
 1. Clone the repository:
    ```bash
    git clone https://github.com/khuat-huy/cse122-2551261034.git
    ```
-2. Open any exercise folder (`ex01/` – `ex22/`) and launch `index.html` directly in a modern web browser or via VS Code **Live Server**.
+2. Open any exercise folder (`ex01/` – `ex23/`) and launch `index.html` directly in a modern web browser or via VS Code **Live Server**.
 
 ## Author
 
