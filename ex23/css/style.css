@@ -70,7 +70,7 @@ body {
   position: absolute;
   inset: auto 0 0;
   padding: 20px 14px 8px;
-  background: linear-gradient(to bottom, transparent, var(--lop-phu));
+  background: linear-gradient(to bottom, transparent, var(--lop-phu) 40%);
   color: var(--chu-anh);
   font-size: 0.875rem;
   font-weight: 600;
