@@ -125,6 +125,19 @@
         setBoundary(previous, page === 1, Math.max(1, page - 1));
         setBoundary(next, page === lastPage, Math.min(lastPage, page + 1));
       };
+
+      pagination.addEventListener("click", (event) => {
+        const link = event.target.closest(".page-link");
+        if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+
+        event.preventDefault();
+        if (link.getAttribute("aria-disabled") === "true") return;
+
+        const page = link.dataset.page
+          ? Number(link.dataset.page)
+          : selectedPage + (link.dataset.direction === "previous" ? -1 : 1);
+        showPage(page);
+      });
     }
   </script>
 </body>
