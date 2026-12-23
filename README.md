@@ -67,13 +67,16 @@ cse122-2551261034/
 ### Bài 24 — Bảng giá dịch vụ 3 gói
 ![Demo Bài 24](docs/screenshots/ex24-demo.png)
 
+## Installation
+
+```bash
+git clone https://github.com/khuat-huy/cse122-2551261034.git
+cd cse122-2551261034
+```
+
 ## Usage
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/khuat-huy/cse122-2551261034.git
-   ```
-2. Open any exercise folder (`ex01/` – `ex24/`) and launch `index.html` directly in a modern web browser or via VS Code **Live Server**.
+Open an exercise folder (`ex01/` through `ex24/`) and launch `index.html` directly in a web browser or through VS Code **Live Server**.
 
 ## Author
 
