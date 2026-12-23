@@ -35,3 +35,17 @@ main.col {
 #assignment-list {
   overflow-wrap: anywhere;
 }
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+
+  main.col {
+    flex-basis: 100%;
+  }
+
+  .chapter-card .list-group-item {
+    flex-wrap: wrap;
+  }
+}
