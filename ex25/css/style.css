@@ -1,0 +1,19 @@
+:root {
+  color-scheme: light;
+  --page-background: #f4f6f7;
+  --details-background: #ffffff;
+  --details-text: #242a30;
+  --details-link: #005fae;
+  --base-gap: 1.5rem;
+}
+
+body.bg-1 {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--page-background);
+}
+
+main.container {
+  flex: 1;
+}
