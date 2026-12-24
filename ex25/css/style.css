@@ -23,3 +23,16 @@ main.container {
   height: 180px;
   object-fit: cover;
 }
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body .card-text {
+  flex: 1;
+}
+
+.card-body .btn-outline {
+  margin-top: auto;
+}
