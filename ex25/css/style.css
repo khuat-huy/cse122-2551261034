@@ -36,3 +36,19 @@ main.container {
 .card-body .btn-outline {
   margin-top: auto;
 }
+
+.destination-details:not(:target) {
+  display: none;
+}
+
+.destination-details {
+  margin-top: var(--base-gap);
+  padding: var(--base-gap);
+  border-radius: 0.5rem;
+  background: var(--details-background);
+  color: var(--details-text);
+}
+
+.destination-details a {
+  color: var(--details-link);
+}
