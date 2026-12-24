@@ -89,3 +89,11 @@ main.container {
     color: var(--details-link);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer,
+  .drawer::backdrop {
+    transition: none !important;
+    animation: none !important;
+  }
+}
