@@ -66,3 +66,26 @@ main.container {
 .skip-link:focus {
   transform: translateY(0);
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page-background: #17202a;
+    --details-background: #242f3b;
+    --details-text: #f0f4fa;
+    --details-link: #9bd3ff;
+  }
+
+  body.bg-1 :is(.travel-hero.bg-white, .card) {
+    background-color: var(--details-background) !important;
+    color: var(--details-text);
+  }
+
+  body.bg-1 :is(.travel-hero, .card) .fg-3 {
+    color: #c6d1df !important;
+  }
+
+  body.bg-1 .card .btn-outline {
+    color: var(--details-link);
+  }
+}
