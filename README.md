@@ -32,7 +32,8 @@ cse122-2551261034/
 ├── ex21/   # Bài 21: Cổng thông tin 4 vùng với CSS Grid Areas
 ├── ex22/   # Bài 22: Chuyển đổi giao diện Sáng / Tối
 ├── ex23/   # Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
-└── ex24/   # Bài 24: Bảng giá dịch vụ 3 gói
+├── ex24/   # Bài 24: Bảng giá dịch vụ 3 gói
+└── ex25/   # Bài 25: Trang du lịch với Navbar & Grid
 ```
 
 ## Preview
@@ -67,6 +68,9 @@ cse122-2551261034/
 ### Bài 24 — Bảng giá dịch vụ 3 gói
 ![Demo Bài 24](docs/screenshots/ex24-demo.png)
 
+### Bài 25 — Trang du lịch với Navbar & Grid
+![Demo Bài 25](ex25/images/demo.png)
+
 ## Installation
 
 ```bash
@@ -76,7 +80,7 @@ cd cse122-2551261034
 
 ## Usage
 
-Open an exercise folder (`ex01/` through `ex24/`) and launch `index.html` directly in a web browser or through VS Code **Live Server**.
+Open an exercise folder (`ex01/` through `ex25/`) and launch `index.html` directly in a web browser or through VS Code **Live Server**.
 
 ## Author
 
