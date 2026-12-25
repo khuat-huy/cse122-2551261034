@@ -52,6 +52,10 @@
     color: var(--field-text);
   }
 
+  .club-card select.form-control {
+    background-image: var(--bs-control-select-bg-dark);
+  }
+
   .club-card .form-field > .form-control:user-invalid {
     border-color: #ff8e8e;
   }
