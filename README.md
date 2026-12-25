@@ -36,7 +36,8 @@ cse122-2551261034/
 ├── ex25/   # Bài 25: Trang du lịch với Navbar & Grid
 ├── ex26/   # Bài 26: Form đăng ký CLB Lập trình Web
 ├── ex27/   # Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion
-└── ex28/   # Bài 28: Trình chiếu ảnh Carousel & Tabs
+├── ex28/   # Bài 28: Trình chiếu ảnh Carousel & Tabs
+└── ex29/   # Bài 29: Bảng dữ liệu sinh viên & Phân trang
 ```
 
 ## Preview
@@ -83,6 +84,9 @@ cse122-2551261034/
 ### Bài 28 — Trình chiếu ảnh Carousel & Tabs
 ![Demo Bài 28](ex28/images/demo.png)
 
+### Bài 29 — Bảng dữ liệu sinh viên & Phân trang
+![Demo Bài 29](ex29/images/demo.png)
+
 ## Installation
 
 ```bash
@@ -92,7 +96,7 @@ cd cse122-2551261034
 
 ## Usage
 
-Open an exercise folder (`ex01/` through `ex28/`) and launch `index.html` directly in a web browser or through VS Code **Live Server**.
+Open an exercise folder (`ex01/` through `ex29/`) and launch `index.html` directly in a web browser or through VS Code **Live Server**.
 
 ## Author
 
