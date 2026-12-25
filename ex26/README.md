@@ -13,9 +13,17 @@ ex26/
 ├── index.html
 ├── css/
 │   └── style.css
+├── images/
+│   └── demo.png
 └── js/
     └── script.js
 ```
+
+## Demo
+
+![Biểu mẫu đăng ký CLB ở chế độ sáng](images/demo.png)
+
+Trang bài tập không tải ảnh. Ảnh chụp minh họa chỉ dùng trong README.
 
 ## Installation
 
