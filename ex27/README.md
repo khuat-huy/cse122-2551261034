@@ -16,8 +16,13 @@ ex27/
 └── images/
     ├── 2-son-doong.jpg
     ├── 5-mekong.jpg
-    └── 6-phong-nha.jpg
+    ├── 6-phong-nha.jpg
+    └── demo.png
 ```
+
+## Demo
+
+![Ba thẻ địa danh và phần hỏi đáp](images/demo.png)
 
 ## Installation
 

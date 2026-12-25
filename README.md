@@ -34,7 +34,8 @@ cse122-2551261034/
 ├── ex23/   # Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
 ├── ex24/   # Bài 24: Bảng giá dịch vụ 3 gói
 ├── ex25/   # Bài 25: Trang du lịch với Navbar & Grid
-└── ex26/   # Bài 26: Form đăng ký CLB Lập trình Web
+├── ex26/   # Bài 26: Form đăng ký CLB Lập trình Web
+└── ex27/   # Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion
 ```
 
 ## Preview
@@ -75,6 +76,9 @@ cse122-2551261034/
 ### Bài 26 — Form đăng ký CLB Lập trình Web
 ![Demo Bài 26](ex26/images/demo.png)
 
+### Bài 27 — Trang sản phẩm du lịch với Card, Modal & Accordion
+![Demo Bài 27](ex27/images/demo.png)
+
 ## Installation
 
 ```bash
@@ -84,7 +88,7 @@ cd cse122-2551261034
 
 ## Usage
 
-Open an exercise folder (`ex01/` through `ex26/`) and launch `index.html` directly in a web browser or through VS Code **Live Server**.
+Open an exercise folder (`ex01/` through `ex27/`) and launch `index.html` directly in a web browser or through VS Code **Live Server**.
 
 ## Author
 
